@@ -77,6 +77,11 @@ function computeValues() {
     var hours = document.getElementById("hours-num-input").value
     var koiElement = document.getElementById("koi-text")
     koiElement.innerHTML = "You would have " + (hours * 7).toPrecision(4).toString() + " Koi, or " + (hours * 5).toPrecision(4).toString() +  " USD for project parts."
+    numInputs[1].max = Math.round(hours * 5)
+    var value = document.getElementById(numInputs[1].id).value;
+    if (value > numInputs[1].max) {
+        document.getElementById(numInputs[1].id).value = numInputs[1].max
+    }
     var spent = document.getElementById("spending-num-input").value
     var moneyElement = document.getElementById("money-text")
     moneyElement.innerHTML = "You would have " + ((8/7) * ((hours * 7) - (spent * 7/5))).toPrecision(4).toString() + " USD left for travel stipends."
