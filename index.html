@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-content">
+        <div class="horizontal-box">
+            <p class="box-item">If you worked for</p>
+            <div class="drag-num-input box-item" title="Drag me up and down">
+                <input id="hours-num-input" class="unselectable" type="number" onchange="numInputChange(event)" min="0" max="100" value="60" />
+            </div>
+            <p class="box-item">hours...</p>
+        </div>
+
+        <p id="koi-text">You would have X Koi, or X USD</p>
+
+        <div class="horizontal-box">
+            <p class="box-item">If you spent</p>
+            <div class="drag-num-input box-item" title="Drag me up and down">
+                <input id="spending-num-input" class="unselectable" type="number" onchange="numInputChange(event)" min="0" max="10000" value="300" />
+            </div>
+            <p class="box-item"> USD on your project parts...</p>
+        </div>
+
+        <p id="money-text">You would have X USD left for travel stipends</p>
+    </div>
+
+
+    <script src="index.js"></script>
+</body>
+</html>

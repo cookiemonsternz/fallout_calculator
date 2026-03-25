@@ -1,0 +1,101 @@
+.drag-num-input {
+  width: 100px;
+  height: 30px;
+  margin-left: 10px;
+}
+
+.drag-num-input input {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  font-size: 20px;
+  cursor: row-resize;
+}
+
+input {
+    outline: 0;
+    outline: 0 !important;
+    outline-style:none;
+    border: none;
+}
+
+input:hover, input:active, input:focus, input:link, input:visited {
+    outline: 0;
+    outline: 0 !important;
+    outline-style:none;
+    border: none;
+}
+
+.unselectable {
+    -moz-user-select: none; /* for FireFox */
+    -webkit-user-select: none; /* for Chrome and Safari */
+    -khtml-user-select: none; /* probably old webkit browsers, but new support it too */
+    user-select: none; /* for future CSS3 compliant browsers */
+}
+
+.horizontal-box {
+    display: flex;
+}
+
+.box-item {
+    margin-left: 1em;
+    margin-right: 1em;
+}
+
+.main-content {
+    font-family: monospace;
+    font-size: larger;
+
+    position: absolute;
+    top:0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    
+    margin: auto;
+
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@media(prefers-color-scheme: light) {
+    .main-content {
+        background-color: #faf4ed;
+        color: #575279;
+    }
+
+    .drag-num-input {
+        /* background-color: #393552; */
+        outline: none;
+        color: #575279;
+    }
+
+    .drag-num-input input {
+        background-color: #f2e9e1;
+        color: #575279;
+        border: 4px solid #fffaf3;
+        border-radius: 10px;
+    }
+}
+
+@media(prefers-color-scheme: dark) {
+    .main-content {
+        background-color: #232136;
+        color: #e0def4;
+    }
+
+    .drag-num-input {
+        /* background-color: #393552; */
+        outline: none;
+        color: #e0def4;
+    }
+
+    .drag-num-input input {
+        background-color: #393552;
+        color: #e0def4;
+        border: 4px solid #2a273f;
+        border-radius: 10px;
+    }
+}
