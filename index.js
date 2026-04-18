@@ -84,7 +84,7 @@ function computeValues() {
     }
     var spent = document.getElementById("spending-num-input").value
     var moneyElement = document.getElementById("money-text")
-    moneyElement.innerHTML = "You would have " + ((8/7) * ((hours * 7) - (spent * 7/5))).toPrecision(4).toString() + " USD left for travel stipends."
+    moneyElement.innerHTML = "You would have " + ((8.5/7) * ((hours * 7) - (spent * 7/5))).toPrecision(4).toString() + " USD left for travel stipends."
 }
 
 computeValues()
